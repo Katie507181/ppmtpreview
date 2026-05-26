@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" role="img" aria-label="Objection practice placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#120e1a"/>
+      <stop offset="1" stop-color="#2a2140"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="900" fill="url(#bg)"/>
+  <path d="M0 612h1000v288H0z" fill="#0b0810"/>
+  <path d="M164 596h672v70H164z" fill="#221832"/>
+  <g fill="#eae6f8" opacity=".65">
+    <circle cx="334" cy="418" r="48"/>
+    <path d="M254 592c14-118 146-118 160 0z"/>
+    <circle cx="674" cy="416" r="44"/>
+    <path d="M604 592c12-108 128-108 140 0z"/>
+  </g>
+  <path d="M410 450c112-60 184-62 252-14" fill="none" stroke="#eae6f8" stroke-opacity=".32" stroke-width="10" stroke-linecap="round"/>
+  <path d="M408 278h254l48 70h-91l-25 48-35-48H408z" fill="#eae6f8" opacity=".18"/>
+  <path d="M440 320h174" stroke="#eae6f8" stroke-opacity=".44" stroke-width="12" stroke-linecap="round"/>
+</svg>

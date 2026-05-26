@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 900" role="img" aria-label="Alumni returning placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#120e1a"/>
+      <stop offset=".56" stop-color="#241a35"/>
+      <stop offset="1" stop-color="#0a0710"/>
+    </linearGradient>
+    <radialGradient id="door" cx=".5" cy=".36" r=".48">
+      <stop stop-color="#eae6f8" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#120e1a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1100" height="900" fill="url(#bg)"/>
+  <rect width="1100" height="900" fill="url(#door)"/>
+  <path d="M380 176h340v600H380z" fill="#eae6f8" opacity=".09"/>
+  <path d="M420 218h260v558H420z" fill="#120e1a" opacity=".7"/>
+  <g fill="#eae6f8" opacity=".54">
+    <circle cx="446" cy="574" r="42"/><path d="M380 742c12-104 120-104 132 0z"/>
+    <circle cx="562" cy="540" r="50"/><path d="M482 742c14-124 146-124 160 0z"/>
+    <circle cx="690" cy="578" r="40"/><path d="M628 742c10-98 114-98 124 0z"/>
+  </g>
+  <path d="M272 776h556" stroke="#6f5ba7" stroke-opacity=".5" stroke-width="11" stroke-linecap="round"/>
+</svg>

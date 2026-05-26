@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-label="Team dynamics placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#211934"/>
+      <stop offset=".72" stop-color="#0d0a13"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="820" fill="url(#bg)"/>
+  <rect y="560" width="1200" height="260" fill="#0a0710"/>
+  <rect x="150" y="500" width="900" height="74" rx="8" fill="#2a2140"/>
+  <g fill="#eae6f8" opacity=".58">
+    <circle cx="250" cy="390" r="42"/><path d="M184 522c12-100 120-100 132 0z"/>
+    <circle cx="420" cy="360" r="48"/><path d="M344 522c14-112 138-112 152 0z"/>
+    <circle cx="600" cy="384" r="44"/><path d="M532 522c12-104 124-104 136 0z"/>
+    <circle cx="780" cy="360" r="48"/><path d="M704 522c14-112 138-112 152 0z"/>
+    <circle cx="950" cy="394" r="42"/><path d="M884 522c12-100 120-100 132 0z"/>
+  </g>
+  <g stroke="#eae6f8" stroke-opacity=".18" stroke-width="4">
+    <path d="M180 204h840M180 250h840M180 296h840"/>
+  </g>
+</svg>

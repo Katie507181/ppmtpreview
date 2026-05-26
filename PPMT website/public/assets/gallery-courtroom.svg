@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Cinematic courtroom placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#241a35"/>
+      <stop offset=".58" stop-color="#120e1a"/>
+      <stop offset="1" stop-color="#08060c"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".62" cy=".18" r=".68">
+      <stop offset="0" stop-color="#eae6f8" stop-opacity=".34"/>
+      <stop offset=".45" stop-color="#6f5ba7" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#120e1a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#light)"/>
+  <path d="M0 560h1200v240H0z" fill="#0e0a15"/>
+  <path d="M132 428h936v84H132z" fill="#2a2140"/>
+  <path d="M186 512h828v82H186z" fill="#171020"/>
+  <path d="M238 594h724v44H238z" fill="#0b0810"/>
+  <g stroke="#eae6f8" stroke-opacity=".18" stroke-width="2">
+    <path d="M260 116v308M422 96v328M592 84v340M768 96v328M940 116v308"/>
+  </g>
+  <g fill="#eae6f8" opacity=".58">
+    <circle cx="312" cy="466" r="22"/>
+    <path d="M276 548c8-48 64-48 72 0z"/>
+    <circle cx="884" cy="462" r="20"/>
+    <path d="M850 548c8-45 60-45 68 0z"/>
+  </g>
+  <rect x="508" y="356" width="184" height="62" rx="5" fill="#eae6f8" opacity=".16"/>
+  <rect x="530" y="374" width="140" height="10" rx="5" fill="#eae6f8" opacity=".34"/>
+</svg>
